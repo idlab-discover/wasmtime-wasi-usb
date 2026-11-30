@@ -1943,7 +1943,7 @@ dependencies = [
 
 [[package]]
 name = "wasmtime-wasi-usb"
-version = "50.0.0"
+version = "51.0.0"
 dependencies = [
  "libc",
  "libusb1-sys",
